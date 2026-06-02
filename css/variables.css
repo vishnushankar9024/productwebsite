@@ -1,0 +1,26 @@
+:root {
+  --navy: #1c2b3a;
+  --navy-deep: #152230;
+  --teal: #29ab87;
+  --teal-hover: #239a79;
+  --green: #37bf61;
+  --yellow-dot: #f0c030;
+  --surface: #f5f7f6;
+  --white: #ffffff;
+  --text-muted: #8a9aab;
+  --text-body: #4a5d6e;
+  --border: #e0e6ea;
+  --max-width: 1280px;
+  --radius: 8px;
+  --radius-btn: 6px;
+  --shadow-card: 0 4px 24px rgba(28, 43, 58, 0.08);
+  --shadow-hover: 0 12px 40px rgba(28, 43, 58, 0.12);
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --hub-engage: #1e6fd9;
+  --hub-commercial: #1b6b8a;
+  --hub-controls: #c2185b;
+  --hub-govern: #7b4fd4;
+  --hub-delivery: #0891b2;
+  --hub-vendor: #d4a017;
+  --hub-asset: #6b7280;
+}

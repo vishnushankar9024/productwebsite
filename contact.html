@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Request a theHub demo — contact Trinergy." />
+    <title>Contact — theHub</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body data-page="contact">
+    <div id="site-header-mount"></div>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-label">Contact</p>
+        <h1>Request a demo</h1>
+        <p class="hero-copy">
+          Tell us about your programme and we will schedule a tailored session — including the Hubs
+          and integrations most relevant to your organisation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start">
+        <form class="contact-form" id="demo-form">
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="company">Organisation</label>
+            <input type="text" id="company" name="company" required />
+          </div>
+          <div class="form-group">
+            <label for="interest">Primary interest</label>
+            <select id="interest" name="interest">
+              <option value="platform">Full platform</option>
+              <option value="engage">engageHub</option>
+              <option value="commercial">commercialHub</option>
+              <option value="controls">controlsHub</option>
+              <option value="govern">governHub</option>
+              <option value="delivery">deliveryHub</option>
+              <option value="vendor">vendorHub</option>
+              <option value="hubibi">Hubibi AI</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your programme</label>
+            <textarea id="message" name="message" placeholder="Programme scale, current tools, timeline…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit request</button>
+        </form>
+        <div>
+          <h3 style="margin-bottom: 16px">Dubai headquarters</h3>
+          <p style="margin-bottom: 24px">Trinergy · United Arab Emirates</p>
+          <p style="color: var(--text-muted); font-size: 14px">
+            We respond to demo requests within two business days. For existing clients, use your
+            dedicated account channel.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
