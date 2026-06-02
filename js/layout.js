@@ -1,5 +1,5 @@
 import { hubs } from './data.js';
-import { hexSvg } from './icons.js';
+import { openHexMark } from './icons.js';
 
 function basePath() {
   const path = window.location.pathname;
@@ -18,7 +18,7 @@ export function renderHeader(active = '') {
   const hubLinks = hubs
     .map(
       (h) =>
-        `<li><a href="${link(h.href.replace(/^\//, ''), base)}" style="--hub-color:${h.color}">${h.textName}</a></li>`,
+        `<li><a href="${link(h.href.replace(/^\//, ''), base)}">${h.textName}</a></li>`,
     )
     .join('');
 
@@ -44,11 +44,13 @@ export function renderHeader(active = '') {
     })
     .join('');
 
+  const logoMark = openHexMark({ size: 40, variant: 'platform', showDot: true });
+
   return `
     <header class="site-header" id="site-header">
       <div class="container nav-inner">
         <a href="${link('index.html', base)}" class="nav-logo" aria-label="theHub home">
-          <span class="hex-mark hex-mark--sm">${hexSvg('#29AB87', 36)}<span class="hex-dot"></span></span>
+          <span class="nav-logo__hex">${logoMark}</span>
           <span><span class="logo-t">t</span>heHub</span>
         </a>
         <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" id="nav-toggle">
@@ -57,7 +59,7 @@ export function renderHeader(active = '') {
         <nav class="nav-links-wrap" id="nav-menu" aria-label="Main">
           <ul class="nav-links">
             ${linksHtml}
-            <li class="nav-cta"><a href="${link('contact.html', base)}" class="btn btn-primary">Request Demo</a></li>
+            <li class="nav-cta"><a href="${link('contact.html', base)}" class="btn btn-primary btn-glow">Request Demo</a></li>
           </ul>
         </nav>
       </div>
@@ -76,16 +78,18 @@ export function renderFooter() {
     .map((h) => `<li><a href="${link(h.href.replace(/^\//, ''), base)}">${h.textName}</a></li>`)
     .join('');
 
+  const logoMark = openHexMark({ size: 36, variant: 'platform', showDot: true });
+
   return `
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
             <a href="${link('index.html', base)}" class="nav-logo">
-              <span class="hex-mark hex-mark--sm">${hexSvg('#29AB87', 36)}<span class="hex-dot"></span></span>
+              <span class="nav-logo__hex">${logoMark}</span>
               <span><span class="logo-t">t</span>heHub</span>
             </a>
-            <p>AI-native project management for construction and real estate development. Project Management. Intelligently.</p>
+            <p>AI-native project management for construction and real estate. <em style="color:var(--teal);font-style:italic">Project Management. Intelligently.</em></p>
           </div>
           <div class="footer-col">
             <h4>Platform</h4>
@@ -107,7 +111,7 @@ export function renderFooter() {
         </div>
         <div class="footer-bottom">
           <p>&copy; ${new Date().getFullYear()} theHub. All rights reserved.</p>
-          <p class="powered-by">Powered by <strong>trinergy</strong></p>
+          <p class="trinergy-lockup"><span class="trinergy-lockup__label">Powered by</span> <strong class="trinergy-lockup__name">trinergy</strong></p>
         </div>
       </div>
     </footer>
