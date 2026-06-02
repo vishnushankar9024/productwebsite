@@ -110,8 +110,10 @@ if (engineGrid) {
     .map(
       (e, i) => `
       <article class="engine-card reveal reveal-delay-${(i % 3) + 1}">
-        <div class="engine-card__frame">${openHexMark({ size: 52, variant: 'platform', showDot: true })}</div>
-        <div class="engine-card__icon">${icon(e.icon)}</div>
+        <div class="engine-card__frame">
+          ${openHexMark({ size: 52, variant: 'platform', showDot: true })}
+          <div class="engine-card__icon">${icon(e.icon)}</div>
+        </div>
         <h3>${e.name}</h3>
         <p>${e.description}</p>
       </article>
