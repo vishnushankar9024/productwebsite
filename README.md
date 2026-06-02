@@ -33,3 +33,14 @@ npm run preview  # preview production build
 
 - Navy `#1C2B3A`, Teal `#29AB87`, Yellow dot `#F0C030`, Surface `#F5F7F6`
 - Hub accents defined in `css/variables.css` and `js/data.js`
+
+## Live site (GitHub Pages)
+
+**https://vishnushankar9024.github.io/productwebsite/**
+
+Pushes to `main` deploy automatically via GitHub Actions (`.github/workflows/deploy.yml`).
+
+```bash
+npm run build:pages    # local build matching production paths
+npm run preview:pages  # preview at /productwebsite/
+```

@@ -17,7 +17,11 @@ const pages = [
   'hubs/asset',
 ];
 
+// GitHub Pages project site: https://<user>.github.io/<repo>/
+const base = process.env.BASE_PATH || '/';
+
 export default defineConfig({
+  base,
   build: {
     rollupOptions: {
       input: Object.fromEntries(
